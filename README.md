@@ -3,7 +3,7 @@
 
 Official repository for RTAformer, a relation-transition-aware framework for Video Scene Graph Generation (VidSGG).
 
-📄 **Paper:** [arXiv:2610.20091](https://arxiv.org/abs/2610.20091)
+📄 **Paper:** [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html) | [arXiv](https://arxiv.org/abs/2610.20091)
 
 ### Overview
 
@@ -14,14 +14,15 @@ Code and pretrained models are currently being organized and will be released in
 
 ### News
 
+- 📄 **Dec. 7, 2026:** Our paper is now available on [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html).
 - 📄 **Oct. 14, 2026:** Our paper is now available on [arXiv](https://arxiv.org/abs/2610.20091).
 - 🎉 **Sep. 20, 2026:** Our paper was accepted to ACCV 2026.
 
 ### TODO
 
-- [x] 📄 Paper Released (arXiv)
-- [ ] 💻 Code - Coming Soon
-- [ ] 📦 Trained Checkpoints - Coming Soon
+- [x] 📄 Paper Release
+- [ ] 💻 Code Release
+- [ ] 📦 Pretrained Model Release
 
 
 ### Citation
@@ -29,13 +30,12 @@ Code and pretrained models are currently being organized and will be released in
 If you find RTAformer useful in your research, please consider citing our paper:
 
 ```bibtex
-@article{heo2026rtaformer,
-  title   = {{RTAformer}: Relation-Transition-Aware Transformer for Video Scene Graph Generation},
-  author  = {Heo, Jaeyeon and Lim, Geuntaek and Choi, Yukyung},
-  journal = {arXiv preprint arXiv:2610.20091},
-  year    = {2026},
-  url     = {https://arxiv.org/abs/2610.20091}
+@InProceedings{Heo_2026_ACCV,
+    author    = {Heo, Jaeyeon and Lim, Geuntaek and Choi, Yukyung},
+    title     = {Relation-Transition-Aware Transformer for Video Scene Graph Generation},
+    booktitle = {Proceedings of the Asian Conference on Computer Vision (ACCV)},
+    month     = {December},
+    year      = {2026},
+    pages     = {5904-5920}
 }
 ```
-
-The citation will be updated with the official ACCV proceedings information once available.
