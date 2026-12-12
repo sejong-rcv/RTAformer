@@ -35,13 +35,13 @@ We use Action Genome and follow the data setup of [OED](https://github.com/guanw
 2. Put the COCO-style annotation [files](https://drive.google.com/drive/folders/1tdfAyYm8GGXtO2okAoH1WgVHVOTl1QYe?usp=share_link) in `annotations/`.
 
 ```
-|-- action-genome
-    |-- annotations   # gt annotations
-        |-- ag_train_coco_style.json
-        |-- ag_test_coco_style.json
-        |-- ...
-    |-- frames        # sampled frames
-    |-- videos        # original videos
+action-genome
+├── annotations                    # gt annotations
+│   ├── ag_train_coco_style.json
+│   ├── ag_test_coco_style.json
+│   └── ...
+├── frames                         # sampled frames
+└── videos                         # original videos
 ```
 
 The scripts read the dataset from `data/action-genome`. Use a symbolic link or set `AG_PATH=/path/to/action-genome`.
