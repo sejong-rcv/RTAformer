@@ -1,10 +1,19 @@
-## [ACCV 2026] RTAformer: Relation-Transition-Aware Transformer for Video Scene Graph Generation
+# [ACCV 2026] RTAformer: Relation-Transition-Aware Transformer for Video Scene Graph Generation
 
-Official repository for RTAformer.
+<div align="center">
 
-📄 **Paper:** [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html) | [arXiv](https://arxiv.org/abs/2610.20091)
+[![CVF Open Access](assets/cvf-badge.svg)](https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html)
+[![arXiv](https://img.shields.io/badge/arXiv-2610.20091-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.20091)
+[![Hugging Face Papers](https://img.shields.io/badge/🤗%20Hugging%20Face-Paper-F59E0B)](https://huggingface.co/papers/2610.20091)
+
+</div>
+
+Official repository for RTAformer, a relation-transition-aware framework for Video Scene Graph Generation (VidSGG).
 
 ### Overview
+
+
+## Overview
 
 - Video scene graph generation models tend to keep the old predicate after the relation between the same subject and object has changed (relational semantic inertia).
 - RTAformer models entity persistence and relation dynamics separately, uses the difference between relation queries of adjacent frames to update predicates, and aligns instance-pair queries 
