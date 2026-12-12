@@ -11,7 +11,7 @@ Official repository for RTAformer.
 across frames during training.
 
 ### News
-- 📄 **Dec. 9, 2026:** Code Released.
+- 💻 **Dec. 9, 2026:** Code Released.
 - 📄 **Dec. 7, 2026:** Our paper is now available on [CVF Open Access](https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html).
 - 📄 **Oct. 14, 2026:** Our paper is now available on [arXiv](https://arxiv.org/abs/2610.20091).
 - 🎉 **Sep. 20, 2026:** Our paper was accepted to ACCV 2026.
