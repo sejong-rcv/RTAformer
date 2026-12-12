@@ -10,8 +10,6 @@
 
 Official repository for RTAformer, a relation-transition-aware framework for Video Scene Graph Generation (VidSGG).
 
-### Overview
-
 
 ## Overview
 
