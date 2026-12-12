@@ -47,7 +47,7 @@ The scripts read the dataset from `data/action-genome`. Use a symbolic link or s
 
 ### Checkpoints
 
-Download the checkpoints and put them in `exps/`.
+Download the checkpoints from [GitHub Releases](https://github.com/sejong-rcv/RTAformer/releases/tag/v1.0.0) and put them in `exps/`.
 
 | Stage | Backbone | File |
 |---|---|---|
