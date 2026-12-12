@@ -2,4 +2,5 @@ exps/
 data/
 Docker/
 __pycache__/
+assets/
 *.pth

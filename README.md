@@ -2,9 +2,12 @@
 
 <div align="center">
 
-[![CVF Open Access](assets/cvf-badge.svg)](https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html)
-[![arXiv](https://img.shields.io/badge/arXiv-2610.20091-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.20091)
-[![Hugging Face Papers](https://img.shields.io/badge/🤗%20Hugging%20Face-Paper-F59E0B)](https://huggingface.co/papers/2610.20091)
+
+
+<a href="https://openaccess.thecvf.com/content/ACCV2026/html/Heo_Relation-Transition-Aware_Transformer_for_Video_Scene_Graph_Generation_ACCV_2026_paper.html"><img src="assets/cvf-badge.png" height="20" alt="CVF Open Access"></a>
+<a href="https://arxiv.org/abs/2610.20091"><img src="https://img.shields.io/badge/arXiv-2610.20091-B31B1B?logo=arxiv&logoColor=white" height="20" alt="arXiv"></a>
+<a href="https://huggingface.co/papers/2610.20091"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Paper-F59E0B" height="20" alt="Hugging Face Papers"></a>
+
 
 </div>
 
@@ -12,10 +15,17 @@ Official repository for RTAformer, a relation-transition-aware framework for Vid
 
 
 ## Overview
-
 - Video scene graph generation models tend to keep the old predicate after the relation between the same subject and object has changed (relational semantic inertia).
 - RTAformer models entity persistence and relation dynamics separately, uses the difference between relation queries of adjacent frames to update predicates, and aligns instance-pair queries 
 across frames during training.
+
+
+
+<p align="center">
+  <img src="assets/teaser.png" width="100%" alt="Overview of RTAformer">
+</p>
+
+
 
 ### News
 - 💻 **Dec. 9, 2026:** Code Released.
